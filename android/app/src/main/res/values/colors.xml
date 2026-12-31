@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="minuit_background">#090C1B</color>
+    <color name="colorPrimary">#090C1B</color>
+    <color name="colorPrimaryDark">#090C1B</color>
+    <color name="colorAccent">#FF7657</color>
+</resources>

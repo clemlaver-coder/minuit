@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Minuit</string>
+    <string name="title_activity_main">Minuit</string>
+    <string name="package_name">com.minuit.app</string>
+    <string name="custom_url_scheme">com.minuit.app</string>
+</resources>
